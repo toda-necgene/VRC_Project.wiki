@@ -1,1 +1,3 @@
-Welcome to the VRC_Project wiki!
+# VRCプロジェクトWIKI
+個人的なナレッジをまとめるノートとして活用
+
